@@ -5,6 +5,7 @@ Artist site for **Shredy** (Fredy Salguero), a Los Angeles house / disco / techn
 - Repo: https://github.com/mrolam/shredydj
 - Domain: shredydj.com (Porkbun). Displayed as **ShredyDJ.com**.
 - Bookings route to **mitch@rolams.com** (Rolam Management) via FormSubmit. The first submission may need a one-time email confirmation.
+- EPK: `assets/Shredy-EPK.pdf` (exported from a corrected Canva copy, booking contact routes to Rolam; no "resident" claim).
 
 ## Content rules
 - Only verified facts: ~5 years DJing; house/disco/techno; co-runs Penthouse Boogie; has played House//Minimal LA (never "resident"); bilingual wedding and corporate gigs.
