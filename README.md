@@ -15,4 +15,7 @@ Artist site for **Shredy** (Fredy Salguero), a Los Angeles house / disco / techn
     python3 -m http.server 8080
 
 ## DNS (Porkbun)
-A @ 185.199.108.153 / .109.153 / .110.153 / .111.153; CNAME www → mrolam.github.io. Keep `CNAME` and `.nojekyll`.
+- A (apex `@`): 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- AAAA (apex `@`): 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
+- CNAME `www` -> mrolam.github.io
+- Remove any Porkbun parking/default records. Keep `CNAME` and `.nojekyll`.
