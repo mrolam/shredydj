@@ -8,7 +8,8 @@ Artist site for **Shredy** (Fredy Salguero), a Los Angeles house / disco / techn
 - EPK: `assets/Shredy-EPK.pdf` (exported from a corrected Canva copy, booking contact routes to Rolam; no "resident" claim).
 
 ## Content rules
-- Only verified facts: ~5 years DJing; house/disco/techno; co-runs Penthouse Boogie; has played House//Minimal LA (never "resident"); bilingual wedding and corporate gigs.
+- Only verified facts: ~5 years DJing; house/disco/techno; used to co-run Penthouse Boogie (the night is no longer going); founding member and resident of House//Minimal (per Fredy, Dec 3 2026); bilingual wedding and corporate gigs.
+- Booked dates live in the Dates section of `index.html`. Add new ones only when Fredy sends them.
 - No invented credits or venues.
 - Do not link or mention other Rolam artists' sites.
 
